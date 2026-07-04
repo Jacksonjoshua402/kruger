@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Oswald", sans-serif;
+  --font-body: "Inter", sans-serif;
+
+  --color-steel-950: #0b0e13;
+  --color-steel-900: #12161e;
+  --color-steel-850: #171c26;
+  --color-steel-800: #1e2530;
+  --color-steel-700: #2c3644;
+  --color-steel-400: #8a97a8;
+  --color-steel-300: #aeb9c7;
+  --color-steel-200: #d2dae3;
+
+  --color-flame-400: #fbbf24;
+  --color-flame-500: #f59e0b;
+  --color-flame-600: #e8830c;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-steel-950);
+  color: var(--color-steel-200);
+  -webkit-font-smoothing: antialiased;
+}
